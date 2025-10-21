@@ -1,0 +1,16 @@
+# Llama-index core library
+llama-index
+# LangChain core library
+langchain
+# Llama-cpp-python for local Llama models
+llama-cpp-python
+# Ollama integration (if you plan to use it)
+llama-index-llms-ollama
+# OpenAI integration (if using GPT models)
+openai
+# For handling environment variables
+python-dotenv
+# For a web search tool (optional)
+tavily-python
+# For parsing PDFs (optional)
+pypdf
